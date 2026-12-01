@@ -1,0 +1,15 @@
+# Maven
+/target/
+
+# Compiled Java files
+*.class
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
